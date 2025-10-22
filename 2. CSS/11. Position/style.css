@@ -1,0 +1,56 @@
+body {
+  font-family: Verdana, sans-serif;
+  padding: 20px;
+}
+
+.static-box {
+  position: static;
+  background-color: #d1c4e9;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.relative-box {
+  position: relative;
+  top: 15px;
+  left: 25px;
+  background-color: #ffe0b2;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.relative-container {
+  position: relative;
+  width: 320px;
+  height: 180px;
+  background-color: #b2dfdb;
+  margin-bottom: 15px;
+}
+
+.absolute-box {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #ffcc80;
+  padding: 10px;
+}
+
+.sticky-box {
+  position: sticky;
+  top: 0;
+  background-color: #f48fb1;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.fixed-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #81d4fa;
+  padding: 12px;
+}
+
+.spacer {
+  height: 900px;
+}

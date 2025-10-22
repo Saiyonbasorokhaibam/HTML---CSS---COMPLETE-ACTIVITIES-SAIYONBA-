@@ -1,0 +1,40 @@
+   body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .box-left {
+      float: left;
+      width: 150px;
+      height: 100px;
+      background-color: #3498db;
+      color: white;
+      text-align: center;
+      line-height: 100px;
+      margin-right: 10px;
+    }
+
+    .box-right {
+      float: right;
+      width: 150px;
+      height: 100px;
+      background-color: #e74c3c;
+      color: white;
+      text-align: center;
+      line-height: 100px;
+      margin-left: 10px;
+    }
+
+    .clear-both {
+      clear: both;
+      margin-top: 20px;
+      padding: 10px;
+      background-color: #f1c40f;
+    }
+
+    .float-img {
+      float: left;
+      width: 200px;
+      margin-right: 10px;
+      margin-bottom: 10px;
+    }

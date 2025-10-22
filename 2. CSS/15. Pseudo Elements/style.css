@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.para::first-letter {
+  font-size: 3em;
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.para::first-line {
+  color: #3498db;
+  font-style: italic;
+}
+
+.heading::before {
+  content: "✨ ";
+  font-size: 1.5em;
+}
+
+.heading::after {
+  content: " ";
+  font-size: 1.5em;
+}
+
+.btn::before {
+  content: "👉 ";
+}
+
+.btn::after {
+  content: " 👈";
+}
+
+.highlight-text::selection {
+  background-color: #f1c40f;
+  color: #000;
+}

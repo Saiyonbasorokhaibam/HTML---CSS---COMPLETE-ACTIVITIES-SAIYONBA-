@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.solid {
+  border: 3px solid #3498db;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.dashed {
+  border: 3px dashed #e74c3c;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.rounded {
+  border: 3px solid #2ecc71;
+  border-radius: 15px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+.different {
+  border-top: 3px solid #9b59b6;
+  border-right: 3px dotted #f1c40f;
+  border-bottom: 3px dashed #e67e22;
+  border-left: 3px solid #34495e;
+  padding: 10px;
+  margin-bottom: 15px;
+}

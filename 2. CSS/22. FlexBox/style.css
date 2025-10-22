@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;         
+  justify-content: space-between; 
+  align-items: center;         
+  gap: 15px;
+  height: 200px;
+}
+
+.box {
+  flex: 1;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.box1 { background-color: #f44336; }
+.box2 { background-color: #2196f3; }
+.box3 { background-color: #4caf50; }
+.box4 { background-color: #ff9800; }

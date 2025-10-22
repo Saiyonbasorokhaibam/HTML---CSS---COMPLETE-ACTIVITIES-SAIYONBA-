@@ -1,0 +1,23 @@
+
+div p {
+  color: #3498db;
+  font-style: italic;
+}
+
+ul > li {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+h2 + p {
+  color: #2ecc71;
+  font-size: 16px;
+  padding: 5px;
+}
+
+h2 ~ p {
+  color: #f39c12;
+  background-color: #fdf5e6;
+  padding: 5px;
+  margin-bottom: 5px;
+}

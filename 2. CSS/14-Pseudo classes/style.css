@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.hover-btn:hover {
+  background-color: #3498db;
+  color: white;
+  cursor: pointer;
+}
+
+.focus-input:focus {
+  border: 2px solid #e74c3c;
+  outline: none;
+  background-color: #fef9e7;
+}
+
+.pseudo-list li:first-child {
+  color: #2ecc71;
+  font-weight: bold;
+}
+
+.pseudo-list li:nth-child(2) {
+  color: #f39c12;
+}
+
+.pseudo-list li:nth-child(3) {
+  color: #9b59b6;
+}
+
+.pseudo-list li:nth-child(4) {
+  color: #e67e22;
+}
+
+.active-btn:active {
+  background-color: #c0392b;
+  color: white;
+  transform: scale(0.95);
+}
+
+.visited-link:visited {
+  color: #8e44ad;
+}
+
+input[type="checkbox"]:checked + label {
+  color: #27ae60;
+  font-weight: bold;
+}

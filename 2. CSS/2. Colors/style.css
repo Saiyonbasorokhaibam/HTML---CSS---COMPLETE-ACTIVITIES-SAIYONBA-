@@ -1,0 +1,28 @@
+ body {
+     font-family: Verdana, sans-serif;
+     padding: 20px;
+     line-height: 1.6;
+ }
+
+ .named-text {
+     color: orange;
+ }
+
+ .hex-bg {
+     background-color: #ffcc00;
+     padding: 10px;
+ }
+
+ .rgb-border {
+     border: 1px solid rgb(0, 128, 255);
+     padding: 10px;
+ }
+
+ .rgba-bg {
+     background-color: rgba(0, 0, 0, 0.2);
+     padding: 10px;
+ }
+
+ .hsl-text {
+     color: hsl(120, 60%, 40%);
+ }

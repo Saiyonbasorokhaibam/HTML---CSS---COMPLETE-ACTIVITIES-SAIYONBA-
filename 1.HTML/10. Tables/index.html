@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Table</title>
+  <style>
+    table {
+      width: 60%;
+      border-collapse: collapse;
+      margin: 30px auto;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 10px;
+    }
+
+    th {
+      background-color: #3498db;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2; /* alternate row color */
+    }
+
+    tfoot td {
+      background-color: #2c3e50;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center;">Student Marks Table</h1>
+
+  <table>
+    
+    <thead>
+      <tr>
+        <th>Student Name</th>
+        <th>Subject</th>
+        <th>Marks</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>Alice</td>
+        <td>Math</td>
+        <td>85</td>
+      </tr>
+      <tr>
+        <td>Bob</td>
+        <td>Science</td>
+        <td>90</td>
+      </tr>
+      <tr>
+        <td>Charlie</td>
+        <td>History</td>
+        <td>78</td>
+      </tr>
+      <tr>
+        <td colspan="3">Thank you!</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td colspan="3">End of Table</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>

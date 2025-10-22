@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Assignment</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        button, input[type="submit"], input[type="reset"] {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover, input[type="submit"]:hover, input[type="reset"]:hover {
+            opacity: 0.8;
+        }
+
+        .danger {
+            background-color: #e74c3c;
+            color: white;
+        }
+
+        .success {
+            background-color: #2ecc71;
+            color: white;
+        }
+
+        .disabled-btn {
+            background-color: #95a5a6;
+            color: white;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Button Assignment</h1>
+
+    <button>Normal Button</button>
+    <button class="success">Submit</button>
+    <button class="danger">Reset</button>
+
+    <button class="disabled-btn" disabled>Disabled Button</button>
+
+    <br><br>
+
+    <input type="submit" value="Submit Button">
+    <input type="reset" value="Reset Button">
+
+</body>
+</html>
